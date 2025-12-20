@@ -11,8 +11,9 @@ private:
 	int Attack_Damage;
 public:
 	ClapTrap();
-	~ClapTrap();
 	ClapTrap &operator=(const ClapTrap &obj);
+	ClapTrap(const ClapTrap &obj); // eklenmedi
+	~ClapTrap();
 	void attack(const std::string& target);
 	void takeDamage(unsigned int amount);
 	void beRepaired(unsigned int amount);
