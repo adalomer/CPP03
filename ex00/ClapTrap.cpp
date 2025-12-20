@@ -29,4 +29,14 @@ ClapTrap::ClapTrap(const ClapTrap &obj)
 }
 void ClapTrap::attack(const std::string& target)
 {
+	std::cout << "ClapTrap " << this->name << " attacks " <<std::endl;
+	std::cout << target << ", causing " << this->Attack_Damage << "damage!" << std::endl;
+	std::cout << "Energy Point before attack: " << this->Energy_Point << std::endl;
+	this->Energy_Point -= 1;
+	std::cout << "Energy Point after attack: " << this->Energy_Point << std::endl;
+}
+void ClapTrap::(void takeDamage(unsigned int amount)
+{
+	std::cout << "ClapTrap " << this->name << " take damage " <<  std::endl;
+	this->Hit_Point -= amount;
 }
