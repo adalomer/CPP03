@@ -3,7 +3,7 @@ CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 SRCS = main.cpp ClapTrap.cpp
 OBJS = $(SRCS:.cpp=.o)
-HEADERS = Fixed.hpp
+HEADERS = ClapTrap.hpp
 
 all: $(NAME)
 $(NAME): $(OBJS) $(HEADERS)
